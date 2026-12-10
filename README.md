@@ -2,7 +2,11 @@
 
 This is the Psync contributor interface: an open-source workspace for testing user experience, accessibility and responsive layouts, and proposing improvements through GitHub. It uses independently written sample content, not the real psychological exercises.
 
-Contribute through [ewelinaewela/psync-ui](https://github.com/ewelinaewela/psync-ui). The contributor demo is intended for [GitHub Pages](https://ewelinaewela.github.io/psync-ui/), which requires a separate manual publication. Creating or merging a PR does not publish the demo or the paid app.
+Contribute through [ewelinaewela/psync-ui](https://github.com/ewelinaewela/psync-ui). Run the contributor demo locally using the instructions below. Creating or merging a PR does not publish the demo or the paid app.
+
+Interface improvements and original proposals for new educational exercises are welcome. Start a new exercise idea with the **New exercise proposal** issue form; prototypes should use fictional prompts and answers. Content, evidence and safety require maintainer and relevant subject-matter review before adoption. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+The repository grants no access to domain administration, deployment credentials, billing, private psychological source materials or users' Journals. The code here is MIT-licensed; contributors can modify their own forks, while production changes require a separate maintainer release.
 
 The route names represent Psync's product areas:
 
