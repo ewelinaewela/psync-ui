@@ -8,6 +8,7 @@ Thank you for considering a contribution. Psync is an early-stage project, so sm
 - improve accessibility or responsive behaviour;
 - improve interface wording and synthetic demo fixtures;
 - propose a carefully scoped feature;
+- propose a new educational exercise for review;
 - improve tests or documentation.
 
 ## Scope: interface contributions
@@ -17,6 +18,14 @@ The public routes use sample content, not real psychological exercises. Please f
 Do not add, upload, reconstruct or request original psychological materials or real exercise scripts in code, issues, screenshots or tests. Feedback about a real exercise should describe the usability problem without copying its full instructions. Content changes require a separate review by the project and relevant subject-matter experts.
 
 Psync must not present itself as therapy, diagnosis, crisis support or medical advice.
+
+## Proposing a new exercise
+
+Open an issue using **New exercise proposal** before implementing it. Describe the educational goal, intended audience, proposed interaction, accessibility needs and possible risks. Link to public research where helpful; do not upload or copy copyrighted source materials or Psync's private exercise scripts.
+
+You may submit your own original proposal and build an interface prototype using fictional prompts and answers in the public demo. A proposal is not an endorsed Psync exercise. Maintainers and relevant subject-matter experts must review the content, evidence, wording and safety before any adoption into the private product. Acceptance is not guaranteed. Real product instructions, sequencing and result scripts remain in the private repository.
+
+Public contributors receive no access to domain administration, payments, production credentials, private materials or users' Journals. Forks and pull requests cannot update the live app; adopting a change and publishing a release are separate maintainer decisions.
 
 ## Development workflow
 

@@ -1,0 +1,33 @@
+name: New exercise proposal
+description: Propose an educational practice for content and safety review.
+title: "Exercise proposal: "
+body:
+  - type: markdown
+    attributes:
+      value: "Share your own original idea and public research links only. Do not share private Psync scripts, copyrighted source documents, license keys, journal entries or personal health information. Proposals require review and do not change the published app."
+  - type: textarea
+    id: goal
+    attributes:
+      label: Educational goal and intended audience
+      description: What skill would this help someone practise, and in what situation?
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: Proposed interaction
+      description: Describe the steps at a high level. A demo prototype should use fictional prompts and answers.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence and limitations
+      description: Link to public research or explain which assumptions need expert review. Do not upload source documents.
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and accessibility
+      description: Describe possible discomfort, ways to stop or skip, and keyboard, mobile or language needs. Psync is educational, not therapy or diagnosis.
+    validations:
+      required: true
